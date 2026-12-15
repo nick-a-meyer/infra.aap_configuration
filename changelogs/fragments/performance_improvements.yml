@@ -1,0 +1,4 @@
+---
+minor_changes:
+- collect-async-status - Reducing the number of tasks executed to collect an error.
+...
